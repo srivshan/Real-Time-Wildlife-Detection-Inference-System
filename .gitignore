@@ -1,0 +1,14 @@
+.vscode
+.venv/
+runs
+.python-version
+mlflow.db
+datasets
+best.engine
+classification
+yolo26n.pt
+yolov8n.pt
+detection
+test.py
+tensorr.py
+preprocessing.ipynb
